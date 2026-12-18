@@ -8,53 +8,56 @@ status: active
 
 # John Doe
 
-<span class="entity">John Doe</span> is part of John identity, principles and reflection system. The owner of this vault: a former freight coordinator who now designs operational systems for small service businesses.
 
-It connects most directly to [[make-the-next-action-obvious|Make the next action obvious]], because the artefact only matters when the underlying idea is clear ([[john-doe-profile-notes|John Doe profile notes]]).
+<span class="entity">John Doe</span> — that is me. I am a 34-year-old operations systems consultant based in Portland, and this is my second brain. I use it to keep my sources, decisions, project evidence and working principles connected, so I do not have to rediscover the same lesson every time a client queue starts behaving badly ([[john-doe-profile-notes|my profile notes]]).
 
 ## Contents
 
-- [[#Why it matters|Why it matters]]
-- [[#Worked example|Worked example]]
-- [[#Decision rules|Decision rules]]
-- [[#Failure mode|Failure mode]]
-- [[#Review questions|Review questions]]
+- [[#Who I am|Who I am]]
+- [[#How I got here|How I got here]]
+- [[#What I do now|What I do now]]
+- [[#How I work|How I work]]
+- [[#What I am learning|What I am learning]]
+- [[#My current focus|My current focus]]
 
-## Why it matters
+## Who I am
 
-In John identity, principles and reflection work, **John Doe** is not an abstract preference. It changes what a person sees when work arrives, who feels responsible for the next step, and how quickly an exception becomes visible. The relevant people are Maya Chen, John’s operations partner; Luis Ortega, a former dispatch supervisor; and Priya Nair, the studio bookkeeper, and the setting is a small Portland studio above a bakery, with client calls on Tuesdays and build work protected on Wednesday and Thursday mornings ([[john-doe-profile-notes|John Doe profile notes]]).
+I am the founder of [[doe-systems-studio|Doe Systems Studio]]. My work sits between operations, workflow design and practical automation: I help clinics, retailers and professional firms see where work is waiting, who owns it, and what should happen next.
 
-The page exists because the same lesson kept appearing under different names. A clinic queue, a retail alert and a legal inbox look unrelated until the hidden pattern is named: work waits where ownership, state or evidence is unclear. Naming the pattern lets John reuse judgement without pretending every client is identical.
+I am calm under pressure, but I am not patient with hidden queues. If a team needs a meeting just to discover where a case is, I treat that as a system failure, not a people failure. My core principle is [[make-the-next-action-obvious|make the next action obvious]].
 
-## Worked example
+The people closest to my work are Maya Chen, my operations partner; Luis Ortega, my former dispatch supervisor; and Priya Nair, who keeps the studio books honest. I work from a small Portland studio above a bakery, keep client calls mainly on Tuesdays, and protect Wednesday and Thursday mornings for build work ([[john-doe-profile-notes|my profile notes]]).
 
-John starts with ten cases and follows each one from arrival to closure. For every case he records the arrival channel, first owner, waiting time, duplicate entry, decision point and final state. Only then does he ask whether automation would help.
+## How I got here
 
-In the worked example behind this page, the measures were six retainer clients, two project slots per quarter, a four-day client week and one no-meeting build day. The important detail is not the number itself; it is that the team could inspect the queue without asking John to interpret it. A system that needs its builder in the room has not finished becoming a system ([[john-doe-profile-notes|John Doe profile notes]]).
+I joined Cascade Freight in 2016 and spent eight years coordinating regional freight. By 2019 I was leading dispatch scheduling, where I learned that a late truck is rarely just a late truck: it is usually a missing update, an unclear owner or an exception nobody escalated early enough.
 
-## Decision rules
+In 2022 I built my first intake board to make blocked work visible. That board changed how I saw my own job. I was no longer only moving freight; I was designing the system that told people what needed attention. In 2024 I founded Doe Systems Studio to do that work for other service businesses ([[career-timeline-2016-to-2026|my career timeline]]).
 
-| Situation | John response | Reason |
-|---|---|---|
-| Work arrives through several channels | Give it one record and one current owner | Duplicate records create duplicate truths |
-| A case cannot proceed | Move it to a visible exception lane | Silent waiting looks like progress |
-| A new field is proposed | Remove or automate an old burden | Adoption has an attention cost |
-| A dashboard is requested | Show blocked work before ranking people | Visibility should build trust, not fear |
-| Evidence conflicts | Preserve both claims and cite both sources | A tidy falsehood is worse than a visible disagreement |
+## What I do now
 
-## Failure mode
+I currently serve six retainer clients and take on two project slots per quarter. My recent work includes the [[clinic-intake-board|Clinic Intake Board]] for Northwind Clinic, [[harbor-stock-signal|Harbor Stock Signal]] for Harbor Retail, and document routing for Atlas Legal.
 
-John once accepted three urgent projects in the same month and discovered that revenue rose while judgement fell; two clients received slower replies and one launch slipped by nine days. That failure is retained here because a second brain should compound judgement, including the judgement bought by embarrassment. The warning sign is a beautiful interface that cannot answer three plain questions: what is stuck, who owns it, and what happens next?
+My job is not to automate everything. I start by following real cases from arrival to closure, naming the states they pass through, and finding where ownership disappears. Only when the queue is visible do I decide whether Airtable, Make, Zapier or a simpler checklist should carry the next step.
 
-> [!warning] Conflict
-> Efficiency and trust can pull in opposite directions. John resolves the tension by showing blocked work and decisions, not by scoring individuals.
+## How I work
 
-## Review questions
+My operating principles are simple:
 
-- What new case would prove this page wrong?
-- Which exception is becoming normal?
-- What burden did the latest change create, and who carries it?
-- Can a new team member follow the evidence back to the source without help?
-- What should be removed before anything else is added?
+- **Make the next correct action obvious.**
+- **Fewer handoffs beat faster handoffs.**
+- **Every dashboard must name its owner.**
+- **Show blocked work before ranking people.**
+- **Remove an old burden before adding a new field, alert or meeting.**
 
-John next step is to protect the Friday review, publish one anonymised case note each month and refuse work that requires hidden queues. Until then, this entity remains a working synthesis, open to correction by better cases ([[john-doe-profile-notes|John Doe profile notes]]).
+I keep a four-day client week and one no-meeting build day. On Fridays I review exceptions, update this vault, and ask what the week taught me that I would otherwise forget. Calm is not the reward after the system works; for me, calm is evidence that the system is working ([[principles-for-calm-operations|my principles for calm operations]]).
+
+## What I am learning
+
+I once accepted three urgent projects in the same month. Revenue rose, but my judgement fell: two clients received slower replies and one launch slipped by nine days. I keep that failure in this vault because I do not want future me to confuse a full calendar with a healthy practice.
+
+I am also learning that visibility can feel like surveillance if I design it badly. I would rather show a blocked case and its owner than rank people against each other. Trust is part of the operating system, not decoration around it.
+
+## My current focus
+
+Right now I am protecting the Friday review, publishing one anonymised case note each month, and refusing work that requires hidden queues. I want this second brain to compound my judgement across Personal, Skills, Projects, Outreach, Tools and Psychology, while keeping every important claim traceable to a source I can inspect.
