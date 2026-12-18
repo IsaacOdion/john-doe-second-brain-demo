@@ -1,86 +1,86 @@
 {
-  "domains/outreach/source/clinic-outreach-campaign-notes.md": {
-    "owner": "John Doe",
-    "sha256": "6ac9418198fdc6c49abd4136727e3373e511d77ed122b081cca7ee1e0cf10dfb"
+  "domains/outreach/source/automation-discovery-call-script.md": {
+    "owner": "Mimi Coker",
+    "sha256": "e73cb7684a781b137a8c03c93e03614f117dea4e1cf09ed756aab50013c90959"
   },
-  "domains/outreach/source/discovery-call-script.md": {
-    "owner": "John Doe",
-    "sha256": "541a3f6f9a24ca914527e190023e2a6d5c5c5326d0d048818ed1b603b1fe8aac"
+  "domains/outreach/source/follow-up-message-examples.md": {
+    "owner": "Mimi Coker",
+    "sha256": "7b80f08d6e309cc908ebaa1e6b6875960d3f907edabb2c0484768d851be94d3b"
   },
-  "domains/outreach/source/follow-up-email-examples.md": {
-    "owner": "John Doe",
-    "sha256": "9ffd04daa7c206fa312ebd1187039bab238139de107bf57dd1c9b4244d1c65ae"
+  "domains/outreach/source/loom-audit-outreach-campaign-notes.md": {
+    "owner": "Mimi Coker",
+    "sha256": "f6786bb020ddaba4fdc561d1b8b3d7adc6e4baeb63624b186161fd0de5a16378"
   },
-  "domains/personal/source/career-timeline-2016-to-2026.md": {
-    "owner": "John Doe",
-    "sha256": "bccaf7a7054e33d0b1bcb557bc2b498a4d4f75f68daa0af098aaf285fcb4f54e"
+  "domains/personal/source/career-timeline-2018-to-2026.md": {
+    "owner": "Mimi Coker",
+    "sha256": "635e854f74e42676e47530e970e1dce621e2b10f2b639956d1f8e7e56470c82b"
   },
-  "domains/personal/source/john-doe-profile-notes.md": {
-    "owner": "John Doe",
-    "sha256": "3121dd2ef88fd0a10895808316ec25435f4f28c816c3f373a7f7776bba88a042"
+  "domains/personal/source/mimi-coker-profile-notes.md": {
+    "owner": "Mimi Coker",
+    "sha256": "a79d79c13e28f891af406f2b419c2ade569ad8c456cb8ba48167125cddba3e36"
   },
-  "domains/personal/source/principles-for-calm-operations.md": {
-    "owner": "John Doe",
-    "sha256": "3711bae4ff3ff5e27b8ac3c919d5f82b3d43f7e09b98430f507a6c010205037d"
+  "domains/personal/source/principles-for-profitable-automation.md": {
+    "owner": "Mimi Coker",
+    "sha256": "9706e9b74c00d2d283f4d7ec1fca3c2215cc10b2bd692296f49b9da656733c82"
   },
-  "domains/projects/source/atlas-legal-document-routing-retrospective.md": {
-    "owner": "John Doe",
-    "sha256": "6415df3dac3e987661d2458bdff8db7e8d572916f871f0154ba7bb9a62078cd7"
+  "domains/projects/source/bloombox-support-triage-retrospective.md": {
+    "owner": "Mimi Coker",
+    "sha256": "4de103e492b71529210669e106e8be34c2e435acec1c9c161c0804034495be36"
   },
-  "domains/projects/source/harbor-retail-inventory-project-notes.md": {
-    "owner": "John Doe",
-    "sha256": "b22eb049c72d0d9edb2c80c8ff37385d6a8626572e4a91870a2a1c974310ed13"
+  "domains/projects/source/brightpath-coaching-lead-leakage-brief.md": {
+    "owner": "Mimi Coker",
+    "sha256": "ddecfaa72242f3627b718c8f1ea0c76bd438a0ca94a66e939ade59a2063a33db"
   },
-  "domains/projects/source/northwind-clinic-intake-brief.md": {
-    "owner": "John Doe",
-    "sha256": "d148a4932bc605fb2706c6d87286dfbc209c27c94fb01376ca55eacd5a79e99a"
+  "domains/projects/source/northgate-legal-proposal-workflow-notes.md": {
+    "owner": "Mimi Coker",
+    "sha256": "f5febe2d63cb68b40b87fc1f67d1e47d417c5f1cf8fb73c1582d80aaf4736513"
+  },
+  "domains/psychology/source/buying-automation-without-hype.md": {
+    "owner": "Mimi Coker",
+    "sha256": "ebe33f8e0412b51d62e0200a56a2e4aa79a81f7d9bb1850e7049f875af3847dd"
   },
   "domains/psychology/source/friction-and-adoption-field-notes.md": {
-    "owner": "John Doe",
-    "sha256": "ba766f2b5d07dd9715497f24954ef9bdd4440891cb375ccfba8d3a638aae77cb"
-  },
-  "domains/psychology/source/status-meetings-and-uncertainty.md": {
-    "owner": "John Doe",
-    "sha256": "b26c74a671b00c7c323ec52fe0df254d7348ec93f2239c566e4a37b5fddd541c"
+    "owner": "Mimi Coker",
+    "sha256": "f2284bfa522621f949817c1e5fa9e5abd98d51f152c40af9d11be43d3f57c2cf"
   },
   "domains/psychology/source/trust-and-visible-progress-notes.md": {
-    "owner": "John Doe",
-    "sha256": "3c6e42c5697c6ad0d91a4c2d16da213fd46049e014e216607ec18d442797409e"
+    "owner": "Mimi Coker",
+    "sha256": "9d4ba0f7586297147d69903dc8581c7a7f49e95acc03eb09aa074ad7f2e7955e"
   },
-  "domains/skills/source/ai-evaluation-rubric.md": {
-    "owner": "John Doe",
-    "sha256": "d75a58ae4915d718844cf69a2e02f7a6dc7489d256ab32a5ec7ecd544d9aabb7"
+  "domains/skills/source/ai-agent-evaluation-rubric.md": {
+    "owner": "Mimi Coker",
+    "sha256": "2a1d45f16c6a19522b97f02c6979694b0808b9e315c304fc26c35aebaaa49e5f"
   },
-  "domains/skills/source/airtable-interface-checklist.md": {
-    "owner": "John Doe",
-    "sha256": "38c5d00e7aeb90a76e5d961bfb49f05d0161419bf65874646d05664e913444a3"
+  "domains/skills/source/airtable-crm-design-checklist.md": {
+    "owner": "Mimi Coker",
+    "sha256": "d1099e2a7dc4203314bb7d8966ec88f49fd1e25ff818022ce06a2ceb3c20a390"
   },
-  "domains/skills/source/workflow-audit-field-notes.md": {
-    "owner": "John Doe",
-    "sha256": "c9cdc548e63b2543cbf40506d8dae356abc0d5faab47248ce92a58788f5aad47"
+  "domains/skills/source/automation-audit-field-notes.md": {
+    "owner": "Mimi Coker",
+    "sha256": "7ed223d06c64997752798a881d716f070c6417216120434143eb06f9dbc38d33"
   },
   "domains/tools/source/git-sync-troubleshooting-log.md": {
-    "owner": "John Doe",
-    "sha256": "9fdf59f60d009e7282dab80615e99b8520ace5b9aa4bc07d730cfdfd602ee9c5"
+    "owner": "Mimi Coker",
+    "sha256": "47289ca0537040505fba2a0597e8ecacbf91a442b137e94757002c1e16aacf6d"
   },
-  "domains/tools/source/make-scenario-handover-checklist.md": {
-    "owner": "John Doe",
-    "sha256": "a344512f0988996c780cd8c043e5982f2048638eb519dae72074a55e2542339a"
+  "domains/tools/source/make-and-n8n-handover-checklist.md": {
+    "owner": "Mimi Coker",
+    "sha256": "87ed907fe2da946ac03c6ddd81c9969034bdf24e392fa4c706a718883e9582d2"
   },
   "domains/tools/source/obsidian-vault-operating-notes.md": {
-    "owner": "John Doe",
-    "sha256": "9d9827643d29c38188635aef78421730c123b64153ebbe769f39693d8cea2b81"
+    "owner": "Mimi Coker",
+    "sha256": "899fdeb5aa0c5a74b038387c964f0883973e5624d382ec9eda09dfaf76e34979"
   },
   "journal/2026-12 Dec/2026-12-05-friday-review.md": {
-    "owner": "John Doe",
-    "sha256": "b3e0cff2bde87fd3a88ff0501785029df3630248ae0a0f9823581dadb22491de"
+    "owner": "Mimi Coker",
+    "sha256": "6dbe22e726de7139d4bce13ffed7bc594b7e6957b520f30da23b413b36dcd68b"
   },
   "journal/2026-12 Dec/2026-12-12-client-call-reflection.md": {
-    "owner": "John Doe",
-    "sha256": "4c34d081301346fa2a3b7fa225ebce289c1f345a702ffa5e405729aae3dfdca8"
+    "owner": "Mimi Coker",
+    "sha256": "8043622062fc668b5894bbd050be177a50791a6bb421da824c4f8ee7c5deee75"
   },
   "journal/2026-12 Dec/2026-12-17-presentation-preparation.md": {
-    "owner": "John Doe",
-    "sha256": "6380ae1c84e6795683433a91661d5b9fba4eafa0faecf15711dc0ba7924e3249"
+    "owner": "Mimi Coker",
+    "sha256": "aabd09541b34dc1413e245eb2f90a4fcb3ccddfe0fd343918c76caff080d93ac"
   }
 }

@@ -1,9 +1,9 @@
-# AGENTS.md — John Doe second brain
+# AGENTS.md — Mimi Coker second brain
 
-John Doe is an operations systems consultant. This vault shows
+Mimi Coker is an AI automation agency owner. This vault shows
 how an LLM can maintain an interlinked Markdown wiki between a person and their
 raw sources, so knowledge compounds instead of being rediscovered per query.
-John curates, asks and approves; the LLM summarises, cross-references, files
+Mimi curates, asks and approves; the LLM summarises, cross-references, files
 and keeps the books.
 
 ## Three layers
@@ -21,7 +21,7 @@ and keeps the books.
 | Domain | Owns |
 |---|---|
 | Personal | Identity, principles, reflections and life lessons. |
-| Skills | Capability and craft: what John can do well. |
+| Skills | Capability and craft: what Mimi can do well. |
 | Projects | Built artefacts and portfolio evidence. |
 | Outreach | Client acquisition, scripts, follow-up and campaign lessons. |
 | Tools | Operating instruments: setup, how-tos and troubleshooting. |
@@ -35,6 +35,6 @@ is routed to one parent domain, and the inbox ends empty.
 
 - Human-readable aliases in prose; path-qualify structural pages.
 - One evidence marker per paragraph, list or callout.
-- First person only for John's own writing; neutral synthesis for other authors.
+- First person only for Mimi’s own writing; neutral synthesis for other authors.
 - Tables of contents use Obsidian heading links.
 - Run `python3 .scripts/lint.py` before sharing or syncing.

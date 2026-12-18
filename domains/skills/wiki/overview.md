@@ -2,22 +2,22 @@
 tags: [overview]
 created: 2026-12-08
 updated: 2026-12-18
-sources: ["[[workflow-audit-field-notes]]","[[airtable-interface-checklist]]","[[ai-evaluation-rubric]]"]
+sources: ["[[automation-audit-field-notes]]","[[airtable-crm-design-checklist]]","[[ai-agent-evaluation-rubric]]"]
 status: active
 ---
 
 # Skills overview
 
-Skills owns capability and craft in John Doe second brain. The
+Skills owns automation capability and delivery craft in Mimi Coker second brain. The
 domain is built to compound: sources stay immutable, wiki pages synthesise,
 and every material claim can be followed back to evidence
-([[workflow-audit-field-notes|Workflow audit field notes]]).
+([[automation-audit-field-notes|Automation audit field notes]]).
 
 ## Threads
 
-- [[workflow-audit-method|Workflow audit method]] — the concrete anchor for this domain.
+- [[twenty-case-automation-audit|Twenty-case automation audit]] — the concrete anchor for this domain.
 - [[evidence-before-automation|Evidence before automation]] — the idea that travels into other domains.
-- [[2026-12-17-how-does-john-decide-what-to-automate-first|How does John decide what to automate first?]] — a filed answer, kept because the question recurs.
+- [[2026-12-17-how-does-mimi-decide-what-to-automate-first|How does Mimi decide what to automate first?]] — a filed answer, kept because the question recurs.
 
 ## Subdomains
 
@@ -30,18 +30,18 @@ and every material claim can be followed back to evidence
 ## Contradictions
 
 Where sources disagree, both claims are preserved here with citations instead of being silently harmonised
-([[airtable-interface-checklist|Airtable interface checklist]]).
+([[airtable-crm-design-checklist|Airtable CRM design checklist]]).
 
 ## Gaps
 
-The open gaps are the next sources to collect: dated outcomes, failed attempts and review notes that test whether the current synthesis still holds ([[ai-evaluation-rubric|AI evaluation rubric]]).
+The open gaps are the next sources to collect: dated outcomes, failed attempts and review notes that test whether the current synthesis still holds ([[ai-agent-evaluation-rubric|AI agent evaluation rubric]]).
 
 
 ## How this domain is used
 
-John opens Skills when he needs capability and craft without rereading every source. The overview is a map, not a replacement for evidence. It names the live threads, the people involved, the measures being watched and the questions still open ([[workflow-audit-field-notes|Workflow audit field notes]]).
+Mimi opens Skills when she needs automation capability and delivery craft without rereading every source. The overview is a map, not a replacement for evidence. It names the live threads, the people involved, the measures being watched and the questions still open ([[automation-audit-field-notes|Automation audit field notes]]).
 
-The people in this part of the vault are Elena Brooks, a clinic operations manager; Samir Patel, a retail inventory lead; and June Park, an AI quality reviewer. The setting is client workshops, recorded workflow walkthroughs and a Friday lab session where John tests one pattern against old cases. Current measures include ten cases per audit, three scored model responses per rubric change, and a target of one reusable pattern per month. Those details keep the domain grounded in work rather than slogans.
+The people in this part of the vault are Adaeze Nwosu, Ibrahim Bello, a BrightPath sales lead and a Northgate Legal partner reviewing AI drafts. The setting is client discovery calls, recorded workflow walkthroughs, Airtable interface reviews and a Friday lab where Mimi tests one pattern against old cases. Current measures include twenty cases per audit, three scored AI responses per rubric change, and a target of one reusable workflow pattern per month. Those details keep the domain grounded in work rather than slogans.
 
 ## Operating rhythm
 
@@ -53,8 +53,8 @@ The people in this part of the vault are Elena Brooks, a clinic operations manag
 
 ## Lesson carried forward
 
-An early interface looked elegant but hid overdue work behind a filter; the team trusted it for a week before discovering eleven stalled cases. The domain keeps that failure visible because future John is exactly the person most likely to repeat it when busy.
+An early Airtable interface looked elegant but hid overdue leads behind a filter; the client trusted it for a week before discovering eleven cold enquiries. The domain keeps that failure visible because future Mimi is exactly the person most likely to repeat it when busy.
 
 ## Next
 
-John will turn the audit notes into a teachable checklist and compare rubric scores across three reviewers. The next ingest should either strengthen a thread here or expose a contradiction worth preserving.
+Mimi will turn the audit notes into a teachable checklist and compare AI rubric scores across three reviewers. The next ingest should either strengthen a thread here or expose a contradiction worth preserving.

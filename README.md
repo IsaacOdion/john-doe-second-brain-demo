@@ -1,6 +1,6 @@
-# John Doe Second Brain
+# Mimi Coker Second Brain
 
-John Doe is an operations systems consultant in Portland. This vault holds his sources, project evidence, working principles and the wiki he maintains with an LLM.
+Mimi Coker is a Nigerian AI automation agency owner based in Lagos. This vault holds her sources, client evidence, workflow patterns, outreach lessons and the wiki she maintains with an LLM.
 
 ## Open it
 
@@ -15,7 +15,7 @@ John Doe is an operations systems consultant in Portland. This vault holds his s
 
 1. [[domains/skills/wiki/overview|Skills overview]] — capability compounding.
 2. [[domains/projects/wiki/overview|Projects overview]] — built artefacts.
-3. [[clinic-intake-board|Clinic Intake Board]] — one concrete system.
+3. [[lead-to-call-pipeline|Lead-to-Call Pipeline]] — one concrete client system.
 4. [[evidence-before-automation|Evidence before automation]] — a reusable idea.
 5. Graph view — colour means page type: overview, index, entity, concept,
    summary, answer, source and journal.

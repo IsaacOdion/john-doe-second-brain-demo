@@ -5,7 +5,7 @@ Usage:
     python .scripts/search.py "formula pattern"            # all domains + journal
     python .scripts/search.py "outreach" --domain outreach # one parent tree
     python .scripts/search.py "leak" --path domains/skills # any subtree
-    python .scripts/search.py "John Doe" --wiki-only          # exclude sources
+    python .scripts/search.py "Mimi Coker" --wiki-only          # exclude sources
 
 Prints path:line: matching text. Case-insensitive.
 """

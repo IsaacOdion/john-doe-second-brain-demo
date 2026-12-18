@@ -2,13 +2,13 @@
 tags: [concept]
 created: 2026-12-10
 updated: 2026-12-18
-sources: ["[[workflow-audit-field-notes]]"]
+sources: ["[[automation-audit-field-notes]]"]
 status: active
 ---
 
 # Skills Automation operating pattern
 
-The **Automation operating pattern** is to start from real cases, name the owner, expose the queue and only then add automation. It links back to [[exception-lanes|Exception lanes]] so the subdomain stays connected to the parent thread ([[workflow-audit-field-notes|Workflow audit field notes]]).
+The **Automation operating pattern** is to start from real cases, name the owner, expose the queue and only then add automation. It links back to [[exception-lanes|Exception lanes]] so the subdomain stays connected to the parent thread ([[automation-audit-field-notes|Automation audit field notes]]).
 
 ## Contents
 
@@ -20,19 +20,19 @@ The **Automation operating pattern** is to start from real cases, name the owner
 
 ## Why it matters
 
-In John capability and craft work, **Skills Automation operating pattern** is not an abstract preference. It changes what a person sees when work arrives, who feels responsible for the next step, and how quickly an exception becomes visible. The relevant people are Elena Brooks, a clinic operations manager; Samir Patel, a retail inventory lead; and June Park, an AI quality reviewer, and the setting is client workshops, recorded workflow walkthroughs and a Friday lab session where John tests one pattern against old cases ([[workflow-audit-field-notes|Workflow audit field notes]]).
+In Mimi’s automation capability and delivery craft work, **Skills Automation operating pattern** is not an abstract preference. It changes what a person sees when work arrives, who feels responsible for the next step, and how quickly an exception becomes visible. The relevant people are Adaeze Nwosu, Ibrahim Bello, a BrightPath sales lead and a Northgate Legal partner reviewing AI drafts, and the setting is client discovery calls, recorded workflow walkthroughs, Airtable interface reviews and a Friday lab where Mimi tests one pattern against old cases ([[automation-audit-field-notes|Automation audit field notes]]).
 
-The page exists because the same lesson kept appearing under different names. A clinic queue, a retail alert and a legal inbox look unrelated until the hidden pattern is named: work waits where ownership, state or evidence is unclear. Naming the pattern lets John reuse judgement without pretending every client is identical.
+The page exists because the same lesson kept appearing under different names. A cold lead, a stalled proposal and a support inbox look unrelated until the hidden pattern is named: work waits where ownership, state or evidence is unclear. Naming the pattern lets Mimi reuse judgement without pretending every client is identical.
 
 ## Worked example
 
-John starts with ten cases and follows each one from arrival to closure. For every case he records the arrival channel, first owner, waiting time, duplicate entry, decision point and final state. Only then does he ask whether automation would help.
+Mimi starts with twenty cases and follows each one from arrival to closure. For every case she records the arrival channel, first owner, waiting time, duplicate entry, decision point and final state. Only then does she ask whether automation would help.
 
-In the worked example behind this page, the measures were ten cases per audit, three scored model responses per rubric change, and a target of one reusable pattern per month. The important detail is not the number itself; it is that the team could inspect the queue without asking John to interpret it. A system that needs its builder in the room has not finished becoming a system ([[workflow-audit-field-notes|Workflow audit field notes]]).
+In the worked example behind this page, the measures were twenty cases per audit, three scored AI responses per rubric change, and a target of one reusable workflow pattern per month. The important detail is not the number itself; it is that the team could inspect the queue without asking Mimi to interpret it. A system that needs its builder in the room has not finished becoming a system ([[automation-audit-field-notes|Automation audit field notes]]).
 
 ## Decision rules
 
-| Situation | John response | Reason |
+| Situation | Mimi response | Reason |
 |---|---|---|
 | Work arrives through several channels | Give it one record and one current owner | Duplicate records create duplicate truths |
 | A case cannot proceed | Move it to a visible exception lane | Silent waiting looks like progress |
@@ -42,10 +42,10 @@ In the worked example behind this page, the measures were ten cases per audit, t
 
 ## Failure mode
 
-An early interface looked elegant but hid overdue work behind a filter; the team trusted it for a week before discovering eleven stalled cases. That failure is retained here because a second brain should compound judgement, including the judgement bought by embarrassment. The warning sign is a beautiful interface that cannot answer three plain questions: what is stuck, who owns it, and what happens next?
+An early Airtable interface looked elegant but hid overdue leads behind a filter; the client trusted it for a week before discovering eleven cold enquiries. That failure is retained here because a second brain should compound judgement, including the judgement bought by embarrassment. The warning sign is a beautiful interface that cannot answer three plain questions: what is stuck, who owns it, and what happens next?
 
 > [!warning] Conflict
-> Efficiency and trust can pull in opposite directions. John resolves the tension by showing blocked work and decisions, not by scoring individuals.
+> Efficiency and trust can pull in opposite directions. Mimi resolves the tension by showing blocked work and decisions, not by scoring individuals.
 
 ## Review questions
 
@@ -55,4 +55,4 @@ An early interface looked elegant but hid overdue work behind a filter; the team
 - Can a new team member follow the evidence back to the source without help?
 - What should be removed before anything else is added?
 
-John next step is to turn the audit notes into a teachable checklist and compare rubric scores across three reviewers. Until then, this concept remains a working synthesis, open to correction by better cases ([[workflow-audit-field-notes|Workflow audit field notes]]).
+Mimi’s next step is to turn the audit notes into a teachable checklist and compare AI rubric scores across three reviewers. Until then, this concept remains a working synthesis, open to correction by better cases ([[automation-audit-field-notes|Automation audit field notes]]).
