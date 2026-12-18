@@ -1,0 +1,86 @@
+{
+  "domains/outreach/source/clinic-outreach-campaign-notes.md": {
+    "owner": "John Doe",
+    "sha256": "6ac9418198fdc6c49abd4136727e3373e511d77ed122b081cca7ee1e0cf10dfb"
+  },
+  "domains/outreach/source/discovery-call-script.md": {
+    "owner": "John Doe",
+    "sha256": "541a3f6f9a24ca914527e190023e2a6d5c5c5326d0d048818ed1b603b1fe8aac"
+  },
+  "domains/outreach/source/follow-up-email-examples.md": {
+    "owner": "John Doe",
+    "sha256": "9ffd04daa7c206fa312ebd1187039bab238139de107bf57dd1c9b4244d1c65ae"
+  },
+  "domains/personal/source/career-timeline-2016-to-2026.md": {
+    "owner": "John Doe",
+    "sha256": "bccaf7a7054e33d0b1bcb557bc2b498a4d4f75f68daa0af098aaf285fcb4f54e"
+  },
+  "domains/personal/source/john-doe-profile-notes.md": {
+    "owner": "John Doe",
+    "sha256": "3121dd2ef88fd0a10895808316ec25435f4f28c816c3f373a7f7776bba88a042"
+  },
+  "domains/personal/source/principles-for-calm-operations.md": {
+    "owner": "John Doe",
+    "sha256": "3711bae4ff3ff5e27b8ac3c919d5f82b3d43f7e09b98430f507a6c010205037d"
+  },
+  "domains/projects/source/atlas-legal-document-routing-retrospective.md": {
+    "owner": "John Doe",
+    "sha256": "6415df3dac3e987661d2458bdff8db7e8d572916f871f0154ba7bb9a62078cd7"
+  },
+  "domains/projects/source/harbor-retail-inventory-project-notes.md": {
+    "owner": "John Doe",
+    "sha256": "b22eb049c72d0d9edb2c80c8ff37385d6a8626572e4a91870a2a1c974310ed13"
+  },
+  "domains/projects/source/northwind-clinic-intake-brief.md": {
+    "owner": "John Doe",
+    "sha256": "d148a4932bc605fb2706c6d87286dfbc209c27c94fb01376ca55eacd5a79e99a"
+  },
+  "domains/psychology/source/friction-and-adoption-field-notes.md": {
+    "owner": "John Doe",
+    "sha256": "ba766f2b5d07dd9715497f24954ef9bdd4440891cb375ccfba8d3a638aae77cb"
+  },
+  "domains/psychology/source/status-meetings-and-uncertainty.md": {
+    "owner": "John Doe",
+    "sha256": "b26c74a671b00c7c323ec52fe0df254d7348ec93f2239c566e4a37b5fddd541c"
+  },
+  "domains/psychology/source/trust-and-visible-progress-notes.md": {
+    "owner": "John Doe",
+    "sha256": "3c6e42c5697c6ad0d91a4c2d16da213fd46049e014e216607ec18d442797409e"
+  },
+  "domains/skills/source/ai-evaluation-rubric.md": {
+    "owner": "John Doe",
+    "sha256": "d75a58ae4915d718844cf69a2e02f7a6dc7489d256ab32a5ec7ecd544d9aabb7"
+  },
+  "domains/skills/source/airtable-interface-checklist.md": {
+    "owner": "John Doe",
+    "sha256": "38c5d00e7aeb90a76e5d961bfb49f05d0161419bf65874646d05664e913444a3"
+  },
+  "domains/skills/source/workflow-audit-field-notes.md": {
+    "owner": "John Doe",
+    "sha256": "c9cdc548e63b2543cbf40506d8dae356abc0d5faab47248ce92a58788f5aad47"
+  },
+  "domains/tools/source/git-sync-troubleshooting-log.md": {
+    "owner": "John Doe",
+    "sha256": "9fdf59f60d009e7282dab80615e99b8520ace5b9aa4bc07d730cfdfd602ee9c5"
+  },
+  "domains/tools/source/make-scenario-handover-checklist.md": {
+    "owner": "John Doe",
+    "sha256": "a344512f0988996c780cd8c043e5982f2048638eb519dae72074a55e2542339a"
+  },
+  "domains/tools/source/obsidian-vault-operating-notes.md": {
+    "owner": "John Doe",
+    "sha256": "9d9827643d29c38188635aef78421730c123b64153ebbe769f39693d8cea2b81"
+  },
+  "journal/2026-12 Dec/2026-12-05-friday-review.md": {
+    "owner": "John Doe",
+    "sha256": "b3e0cff2bde87fd3a88ff0501785029df3630248ae0a0f9823581dadb22491de"
+  },
+  "journal/2026-12 Dec/2026-12-12-client-call-reflection.md": {
+    "owner": "John Doe",
+    "sha256": "4c34d081301346fa2a3b7fa225ebce289c1f345a702ffa5e405729aae3dfdca8"
+  },
+  "journal/2026-12 Dec/2026-12-17-presentation-preparation.md": {
+    "owner": "John Doe",
+    "sha256": "6380ae1c84e6795683433a91661d5b9fba4eafa0faecf15711dc0ba7924e3249"
+  }
+}

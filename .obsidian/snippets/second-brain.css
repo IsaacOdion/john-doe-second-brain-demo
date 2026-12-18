@@ -1,0 +1,122 @@
+/* Second Brain — person/entity spans, verbatim quotes, links, conflict callouts
+   (see .schema/editorial.md). Colour scheme, revised Dec 14, 2026:
+   person = yellow, entity = green, page links = blue, quotes = pale lime,
+   conflict callouts = muted plum. */
+
+.person {
+  color: var(--dark-castle-palette-light-yellow, #ffd580);
+  font-weight: 600;
+}
+
+.entity {
+  color: var(--dark-castle-palette-green, #08d220);
+}
+
+q {
+  color: var(--dark-castle-palette-light-green, #bae67e);
+  quotes: "“" "”";
+}
+q::before { content: open-quote; }
+q::after { content: close-quote; }
+
+/* Page links are blue (reading view + live preview / source mode). */
+a.internal-link,
+.cm-hmd-internal-link,
+.cm-link {
+  color: var(--dark-castle-palette-light-blue, #4dbced);
+}
+a.internal-link:hover,
+.cm-hmd-internal-link:hover {
+  color: var(--dark-castle-palette-blue, #4164ff);
+}
+
+/* Broken/unresolved links must be obvious, never blend in. */
+a.internal-link.is-unresolved,
+.cm-hmd-internal-link.is-unresolved {
+  color: var(--dark-castle-palette-light-red, #ef6b73);
+  text-decoration: underline dashed
+    var(--dark-castle-palette-light-red, #ef6b73);
+  opacity: 0.85;
+}
+
+/* Conflict callouts (> [!warning] Conflict) get a distinct muted-plum ground
+   with a strong left border, clearly apart from the theme accent. */
+body.theme-dark .callout[data-callout="warning"],
+body.theme-light .callout[data-callout="warning"] {
+  --callout-color: #966eaa !important;
+  background-color: color-mix(
+    in srgb,
+    #966eaa 18%,
+    transparent
+  ) !important;
+  border-left: 4px solid #966eaa !important;
+}
+body .callout[data-callout="warning"] .callout-title,
+body .callout[data-callout="warning"] .callout-icon {
+  color: #966eaa !important;
+}
+
+/* Bold text is warm amber — distinct, but blue belongs to page links
+   and green to entities. */
+.markdown-rendered strong,
+.cm-strong {
+  color: var(--dark-castle-palette-light-orange, #ffb86b);
+}
+
+/* Page links bolden on hover to signal interactivity. */
+a.internal-link:hover,
+.cm-hmd-internal-link:hover {
+  font-weight: 700;
+}
+
+/* Page links are blue everywhere — body, properties panel, breadcrumbs —
+   and blue + bold on hover. */
+a.internal-link,
+.metadata-link-inner,
+.metadata-property-value a,
+.view-header-breadcrumb a {
+  color: var(--dark-castle-palette-light-blue, #4dbced) !important;
+}
+a.internal-link:hover,
+.metadata-link-inner:hover,
+.metadata-property-value a:hover,
+.view-header-breadcrumb a:hover {
+  color: var(--dark-castle-palette-light-blue, #4dbced) !important;
+  font-weight: 700;
+}
+
+/* Force Obsidian's own link variables blue, in case the theme sets them. */
+body {
+  --link-color: #4dbced;
+  --link-color-hover: #4dbced;
+  --link-external-color: #4dbced;
+  --link-external-color-hover: #4dbced;
+}
+.markdown-rendered a.internal-link,
+.markdown-source-view.mod-cm6 .cm-hmd-internal-link,
+.markdown-source-view.mod-cm6 .cm-link {
+  color: #4dbced !important;
+}
+.markdown-rendered a.internal-link:hover,
+.markdown-source-view.mod-cm6 .cm-hmd-internal-link:hover {
+  color: #4dbced !important;
+  font-weight: 700;
+}
+
+/* No underlines on page links; colour + hover bold carry the signal. */
+body {
+  --link-decoration: none;
+  --link-decoration-hover: none;
+  --link-external-decoration: none;
+  --link-external-decoration-hover: none;
+}
+.markdown-rendered a.internal-link,
+.markdown-source-view.mod-cm6 .cm-hmd-internal-link {
+  text-decoration: none !important;
+}
+
+/* Italic text is bright magenta — blue belongs to page links. */
+.markdown-rendered em,
+.cm-em {
+  color: #f05ac8;
+}
