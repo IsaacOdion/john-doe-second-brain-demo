@@ -4,10 +4,11 @@ John Doe is an operations systems consultant in Portland. This vault holds his s
 
 ## Open it
 
-1. Unzip `john-doe-second-brain-demo.zip`.
+1. Clone `https://github.com/IsaacOdion/john-doe-second-brain-demo.git`.
 2. In Obsidian, choose **Open folder as vault**.
-3. Select the unzipped `john-doe-second-brain-demo` folder.
-4. Start with [[domains/projects/wiki/overview|Projects overview]], then open
+3. Select the cloned `john-doe-second-brain-demo` folder.
+4. Use the Git plugin to pull updates before presenting.
+5. Start with [[domains/projects/wiki/overview|Projects overview]], then open
    Graph view.
 
 ## Start here
