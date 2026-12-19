@@ -11,3 +11,6 @@
 
 ## [2026-12-18] note | Page depth
 - Expanded sources and wiki pages with worked examples, decision rules, failure modes and review questions so the vault reads as a lived-in system rather than a scaffold.
+
+## [2026-12-19] ingest | New sources
+- Ingested private admin notes and team/retention notes; wiki records the privacy rule and retention lesson without republishing identifiers.

@@ -12,3 +12,4 @@
 - [[sell-the-leak-not-the-tool|Sell the leak not the tool]] — **Sell the leak not the tool** means this: Clients buy recovered leads, faster proposals and calmer delivery; Airtable, Make, n8n and AI are only mechanisms. (updated 2026-12-18)
 - [[specificity-creates-trust|Specificity creates trust]] — **Specificity creates trust** means this: A precise observation about a prospect workflow earns more trust than broad claims about AI efficiency. (updated 2026-12-18)
 - [[2026-12-17-what-outreach-message-works-best-for-mimi|What outreach message works best for Mimi?]] — The best message names one visible leak, shows its cost in ordinary language and offers a paid automation audit or thirty-minute workflow review with an easy no. (updated 2026-12-18)
+- [[price-the-bottleneck|Price the bottleneck]] — Charge for the constraint removed, never the hours spent. (updated 2026-12-19)

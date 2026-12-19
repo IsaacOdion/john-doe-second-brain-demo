@@ -82,5 +82,17 @@
   "journal/2026-12 Dec/2026-12-17-presentation-preparation.md": {
     "owner": "Mimi Coker",
     "sha256": "aabd09541b34dc1413e245eb2f90a4fcb3ccddfe0fd343918c76caff080d93ac"
+  },
+  "domains/personal/source/mimi-private-admin-notes.md": {
+    "owner": "Mimi Coker",
+    "sha256": "77aed682d235cb3ef4ab45ff258d71720fdcc47ac65edee3dd7b762fca8cf5f8"
+  },
+  "domains/outreach/source/pricing-experiments-2026.md": {
+    "owner": "Mimi Coker",
+    "sha256": "d247633f74d5bea296e270f30b616597fc6c247df21e1b968ede05d0acaa3f17"
+  },
+  "domains/personal/source/team-and-retention-notes.md": {
+    "owner": "Mimi Coker",
+    "sha256": "5e6437e03f58bc582a9ac8b516eb6ca83cfc67528160e26e903b903b106003bb"
   }
 }
